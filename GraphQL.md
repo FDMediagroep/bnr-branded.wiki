@@ -1,6 +1,6 @@
 ## How to query
 
-A simple POST request with the GraphQL Query as JSON body is everything you need to query a GraphQL Server.
+A simple POST request with the GraphQL Query as body is everything you need to query a GraphQL Server.
 Examples here:
 
 https://graphql.org/graphql-js/graphql-clients/
