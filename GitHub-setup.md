@@ -1,3 +1,7 @@
+## Add external collaborators
+
+Add external collaborators [here](https://github.com/FDMediagroep/bnr-branded/settings/access)
+
 ## Dependabot alerts
 
 Go to the [Security](https://github.com/FDMediagroep/bnr-branded/security) tab and enable [Dependabot alerts](https://github.com/FDMediagroep/bnr-branded/security/dependabot). This will allow dependabot to send an alert when a security vulnerability has been detected.
