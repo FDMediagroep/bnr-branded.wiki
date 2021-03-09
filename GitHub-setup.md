@@ -13,4 +13,4 @@ Add a [`/.github/workflows/build.yml`](https://github.com/FDMediagroep/bnr-brand
 
 ## Add environment variables
 
-Add environment variables for use during builds/tests [here](https://github.com/FDMediagroep/bnr-branded/settings/secrets/actions).
+Add `new repository secrets` for use during builds/tests [here](https://github.com/FDMediagroep/bnr-branded/settings/secrets/actions).
