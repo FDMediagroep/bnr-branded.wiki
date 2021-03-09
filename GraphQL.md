@@ -5,11 +5,23 @@ Examples here:
 
 https://graphql.org/graphql-js/graphql-clients/
 
+Example:
+
+```JavaScript
+fetch('/graphql', {
+  method: 'POST',
+  headers: {
+    'Content-Type': 'application/json',
+    'Accept': 'application/json',
+  },
+  body: JSON.stringify({query: "{ hello }"})
+})
+  .then(r => r.json())
+  .then(data => console.log('data returned:', data));
 ```
-{
-  query: "{}",
-  mutation: "{}"
-}
+
+```
+data returned: Object { hello: "Hello world!" }
 ```
 
 ## Prevent resource hacking/DDOS
