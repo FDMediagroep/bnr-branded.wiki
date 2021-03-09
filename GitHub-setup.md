@@ -9,4 +9,8 @@ Go to the [Security](https://github.com/FDMediagroep/bnr-branded/security) tab a
 
 ## Automate Builds + Tests
 
-Add a [`/.github/workflows/build.yml`](https://github.com/FDMediagroep/bnr-branded/blob/main/.github/workflows/build.yml) to use GitHub Actions to automate building/testing of the project
+Add a [`/.github/workflows/build.yml`](https://github.com/FDMediagroep/bnr-branded/blob/main/.github/workflows/build.yml) to use GitHub Actions to automate builds/tests of the project
+
+## Add environment variables
+
+Add environment variables for use during builds/tests [here](https://github.com/FDMediagroep/bnr-branded/settings/secrets/actions).
