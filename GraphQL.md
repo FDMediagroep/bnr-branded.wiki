@@ -5,6 +5,13 @@ Examples here:
 
 https://graphql.org/graphql-js/graphql-clients/
 
+```
+{
+  query: "{}",
+  mutation: "{}"
+}
+```
+
 ## Prevent resource hacking/DDOS
 
 * https://github.com/stems/graphql-depth-limit
