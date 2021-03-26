@@ -24,6 +24,13 @@ fetch('/graphql', {
 data returned: Object { hello: "Hello world!" }
 ```
 
+## GraphQL config
+
+https://graphql-config.com/ aims to standardize configuration for all GraphQL related tooling.
+It recommends having all GraphQL related configuration in a file at the root of the project named `.graphqlrc`.
+Furthermore it specifies the format of this configuration file.
+The official VSCode GraphQL plugin makes use of this configuration standard.
+
 ## Prevent resource hacking/DDOS
 
 * https://github.com/stems/graphql-depth-limit
