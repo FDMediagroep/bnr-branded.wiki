@@ -31,6 +31,14 @@ It recommends having all GraphQL related configuration in a file at the root of 
 Furthermore it specifies the format of this configuration file.
 The official VSCode GraphQL plugin makes use of this configuration standard.
 
+## IDE GraphQL plugin
+
+For autocomplete, syntax highlighting and inline query execution.
+
+* Official [VSCode GraphQL plugin](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql)
+* 3rd party [IntelliJ JS GraphQL plugin](https://plugins.jetbrains.com/plugin/8097-js-graphql)
+
+
 ## Prevent resource hacking/DDOS
 
 * https://github.com/stems/graphql-depth-limit
